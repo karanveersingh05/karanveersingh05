@@ -1,9 +1,9 @@
 ![img](assets/IMG_7047.PNG)
 #  About:
-Machine Learning
-Data Science and Analytics
-Intermediate Python
-Intermediate Java
+Machine Learning <br>
+Data Science and Analytics <br>
+Intermediate Python <br>
+Intermediate Java <br>
 # 📊 Stats:
 
 ![](https://github-readme-stats.vercel.app/api?username=karanveersingh05&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<hr/>
