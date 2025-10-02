@@ -1,11 +1,9 @@
 ![img](assets/IMG_7047.PNG)
-# 👨🏽‍💻 About:
-☁️ Cloud Computing Enthusiast <br/>
-☕ Java Developer <br/>
-🐍 Python Programmer <br/>
-🧠 Machine Learning Explorer <br/>
-🧩 DSA Practitioner <br/>
-🍃 still learning... <br/>
+#  About:
+Machine Learning
+Data Science and Analytics
+Intermediate Python
+Intermediate Java
 # 📊 Stats:
 
 ![](https://github-readme-stats.vercel.app/api?username=karanveersingh05&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<hr/>
