@@ -1,19 +1,40 @@
 ![img](assets/IMG_7047.PNG)
-#  About:
-Machine Learning <br>
-Data Science and Analytics <br>
-Intermediate Python <br>
-Intermediate Java <br>
-# 📊 Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=karanveersingh05&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<hr/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=karanveersingh05&theme=github-dark-blue&hide_border=false)<hr/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=karanveersingh05&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+# Karan Veer Singh
 
-# 🏆 Trophies
+Interested in Machine Learning, Systems, and how technology intersects with
+real-world economic problems. I build with Python and Java - data pipelines,
+ML workflows, cybersecurity tooling, and recommendation systems.
 
-![](https://github-profile-trophy.vercel.app/?username=karanveersingh05&theme=monokai&no-frame=true&no-bg=true&margin-w=4)
+GitHub is not where I live. My work shows up here when it's worth sharing,
+not to maintain a streak or flex a contribution graph.
 
-# ✍🏼 Quote of the day
+---
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**Languages:**
+- Python - intermediate, primary language for ML and data work
+- Java - intermediate, OOP, Swing GUI, JDBC, MVC architecture
+
+**Machine Learning & Data Science:**
+- Supervised & unsupervised learning - regression, classification, clustering
+- Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
+- Feature engineering, model evaluation, cross-validation
+- TF-IDF, cosine similarity, collaborative filtering, Jaccard similarity
+- Random forests, SVM, Naive Bayes, KNN, K-Means, PCA
+- Deep learning exposure - CNNs, LSTMs, NLP with NLTK
+- Explainable AI - SHAP, LIME, ELI5
+
+**Cybersecurity & Systems:**
+- ML-driven phishing detection and log anomaly detection
+- Isolation Forest, RAG-based AI tooling
+- MITRE ATT&CK and OWASP frameworks
+- Linux, Cloud Computing
+
+**Web & Tools:**
+- Flask, Git, GitHub, Vercel
+- HTML, CSS
+- Jupyter, Anaconda
+
+  etc,etc........
+
+---
