@@ -2,9 +2,9 @@
 
 # Karan Veer Singh
 
-BTech CSE, Amity, class of 2026. I work where data meets money: pipelines, dashboards, financial analysis, and the systems behind them. I am looking for roles in Bengaluru across data, finance, and business development.
+BTech CSE, Amity, class of 2026. I build data pipelines, ML models, and financial analytics systems, mostly in Python and SQL. Around that: Power BI for reporting, React and TypeScript on the front end, PostgreSQL and Supabase underneath, and ERP systems where the business logic lives.
 
-Python is my main tool. I have done data analyst work at Bluestock and run digital operations at Vajra, so I have seen both sides of the job: cleaning the numbers, and getting people to act on them. SEO and website operations come with that territory.
+Data analyst work at Bluestock, digital operations at Vajra. That mix covers both ends of the work: cleaning and modelling the numbers, then SEO and website operations to get them in front of people.
 
 GitHub is not where I live. My work shows up here when it's worth sharing, not to maintain a streak or flex a contribution graph.
 
